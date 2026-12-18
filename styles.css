@@ -43,6 +43,12 @@ article li + li { margin-top: .3rem; }
 #education article > span { color: var(--muted); font-size: .9rem; }
 #publications article { margin-bottom: 1.6rem; }
 .authors,.venue { font-size: .95rem; margin: .35rem 0; }
+#publications .publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem;
+}
 .participations-list { list-style: none; padding: 0; margin: 0; }
 .participations-list li + li { margin-top: 1.4rem; }
 .participations-list p { margin: .2rem 0; }
