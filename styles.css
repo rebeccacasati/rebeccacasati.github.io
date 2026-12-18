@@ -43,12 +43,11 @@ article li + li { margin-top: .3rem; }
 #education article > span { color: var(--muted); font-size: .9rem; }
 #publications article { margin-bottom: 1.6rem; }
 .authors,.venue { font-size: .95rem; margin: .35rem 0; }
-#publications .publication-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.75rem;
-}
+#publications .publication-links {display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem;}
+.image-preview {position: relative;}
+.preview-image {display: none; position: absolute; top: 100%; left: 0; width: 600px; max-width: 75vw; height: auto; padding: 10px; background: white; border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15); z-index: 100; pointer-events: none;}
+.image-preview:hover .preview-image,
+.image-preview:focus-visible .preview-image { display: block;}
 .participations-list { list-style: none; padding: 0; margin: 0; }
 .participations-list li + li { margin-top: 1.4rem; }
 .participations-list p { margin: .2rem 0; }
